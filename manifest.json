@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Bottomless Starred Coffees",
-  "version": "1.0.0",
-  "description": "Visually categorizes your starred (loved) coffees into a dedicated section at the top of bottomless.com/orders.",
+  "name": "Bottomless Coffee Companion",
+  "version": "2.0.0",
+  "description": "Upgrades bottomless.com/orders and /shop with a Starred section, live async availability, search & filters, tasting notes, stats, journal export, and $/oz shop overlays.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -11,7 +11,7 @@
   "content_scripts": [
     {
       "matches": ["https://www.bottomless.com/*"],
-      "js": ["src/orders-logic.js", "src/content.js"],
+      "js": ["src/orders-logic.js", "src/shop-module.js", "src/content.js"],
       "css": ["src/styles.css"],
       "run_at": "document_idle"
     }
